@@ -1,0 +1,66 @@
+:root{
+    --verde-comba: #b2d235;
+    --oscuro-comba: #004a2f; 
+}
+body{
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+.form-card{
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    border-top: 6px solid var(--verde-comba);
+}
+
+.logo-comba {
+    width: 180px;
+    height: auto;
+    margin-bottom: 20px;
+}
+h1 {
+    color: var(--oscuro-comba);
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+} 
+
+.django-form{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+
+} 
+
+.btn-submit {
+    background-color: var(--oscuro-comba);
+    color: white;
+    border: none;
+    padding: 12px;
+    width: 100%;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.btn-submit:hover {
+    background-color: var(--verde-comba);
+    color: var(--oscuro-comba);
+}

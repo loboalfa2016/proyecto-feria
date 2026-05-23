@@ -1,0 +1,26 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Feria de Emprendimiento</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body style="background-image: url('{% static 'img/fondo.jpg' %}');">
+    <main class="main-container">
+        <div class="form-card">
+            <img src="{% static 'img/logo.png' %}" alt="Logo" class="logo-comba">
+            <h1>Registro Feria de Emprendimiento</h1>
+            <form method="POST">
+                {% csrf_token %}
+                <div class="django-form">
+                    {{ form.as_p }}
+                    <button type="submit" class="btn-submit">Registrar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>
